@@ -42,11 +42,14 @@ content_blocks:
           results.
       - title: Financial Modelling
         image: ../images/solutions/financial-modelling.jpeg
-        content: Building Financial Clarity and Confidence. We develop tailored
-          financial models that help organisations assess investment
-          opportunities, evaluate financial performance, forecast outcomes, and
-          make sound financial decisions in an increasingly complex economic
-          environment.
+        content: >-
+          **Building Financial Clarity and Confidence**
+
+
+          We develop tailored financial models that help organisations assess
+          investment opportunities, evaluate financial performance, forecast
+          outcomes, and make sound financial decisions in an increasingly
+          complex economic environment.
       - title: Risk Management
         image: ../images/solutions/risk-management.jpg
         content: Anticipate Risk. Evaluate Uncertainty. Make Informed Decisions. We

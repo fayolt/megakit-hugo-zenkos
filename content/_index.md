@@ -33,7 +33,7 @@ content_blocks:
       - title: Balanced Scorecard
         image: ../images/solutions/balanced-scorecard.jpeg
         content: >-
-          **Strategy - Alignment - Execution.**
+          **Strategy - Alignment - Execution**
 
 
           We help organisations translate their vision into actionable

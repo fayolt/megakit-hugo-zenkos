@@ -52,8 +52,11 @@ content_blocks:
           complex economic environment.
       - title: Risk Management
         image: ../images/solutions/risk-management.jpg
-        content: Anticipate Risk. Evaluate Uncertainty. Make Informed Decisions. We
-          provide advanced risk assessment, quantitative analysis, and
+        content: >-
+          **Anticipate Risk. Evaluate Uncertainty. Make Informed Decisions.**
+
+
+          We provide advanced risk assessment, quantitative analysis, and
           simulation-based solutions to help organisations understand potential
           risks, evaluate possible outcomes, and make better-informed decisions.
       - title: Analytics for decision

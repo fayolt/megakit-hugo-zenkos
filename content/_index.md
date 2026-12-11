@@ -53,7 +53,7 @@ content_blocks:
       - title: Risk Management
         image: ../images/solutions/risk-management.jpg
         content: >-
-          **Anticipate Risk. Evaluate Uncertainty. Make Informed Decisions.**
+          **Anticipate - Evaluate - Decide**
 
 
           We provide advanced risk assessment, quantitative analysis, and

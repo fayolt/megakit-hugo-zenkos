@@ -56,16 +56,15 @@ content_blocks:
           **Monte Carlo Simulation**
 
           
-          One of the tools we use to ensure that our clients’ projects are run
-          in time and on budget is the @Risk. Which as enable us to undertake up
-          to 10,000 simulations to provide the best analysis to our clients in
+          We ensure that our clients’ projects are run
+          in time and on budget by using our own design tool which enable us to undertake a large number of simulations to provide the best analysis to our clients in
           managing their projects. The projects vary from renewable energy,
           crude oil, construction, infrastructure, and agriculture and
           healthcare systems
       - title: Analytics for decision
         image: ../images/solutions/analytics-gemini.jpeg
         content: >-
-          We use powerful statistical tools such as StatTools and XLStat to
+          We use our own AI driven analytics tools to
           provide qualitative and quantitative analysis to our clients
       - title: Software Solutions
         image: ../images/solutions/software-solutions.jpg

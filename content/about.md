@@ -11,8 +11,8 @@ content_blocks:
     content:
       - text: "Strategy development and execution using the Institute way from Balanced Scorecard Institute"
       - text: "Projects risk evaluation using the best world class tools in risk evaluation, Monte Carlos simulation, simulations to advise our clients to run their project on time and on budget."
-      - text: "Use Statistical tools business analytics, precision tree, NeuralTool, Evolver and TopRank and tools supported by artificial intelligence to advise our clients to know what matters in decision making."
-      - text: "We use the best financial modelling tools and support to our clients in developing green and brown projects."
+      - text: "Statistical analysis, business analytics, and AI-driven tools to support informed, data-driven decision-making."
+      - text: "Financial modelling and advisory services to support clients in the development of greenfield and brownfield projects."
     background_image: "/images/about/home-1.jpeg"
     # link:
     #   text: "Get in touch"

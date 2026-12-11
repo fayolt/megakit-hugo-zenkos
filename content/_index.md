@@ -67,10 +67,13 @@ content_blocks:
           business decisions.
       - title: Software Solutions
         image: ../images/solutions/software-solutions.jpg
-        content: Technology That Simplifies Business Complexity. We develop innovative
-          software solutions designed to address business challenges, streamline
-          processes, and enhance analytical and decision-making capabilities.
-          Coming Soon ...
+        content: >-
+          **Technology That Simplifies Business Complexity.**
+
+
+          We develop innovative software solutions designed to address business
+          challenges, streamline processes, and enhance analytical and
+          decision-making capabilities. Coming Soon ...
   - _bookshop_name: cta_mini
     preheading: We provide a wide range of services
     heading: |-

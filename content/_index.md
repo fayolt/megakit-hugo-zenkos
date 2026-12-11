@@ -39,8 +39,7 @@ content_blocks:
         content: "Turning Data into Actionable Insights. We combine statistical analysis, business analytics, and AI-powered capabilities to transform complex data into meaningful insights that support smarter, evidence-based business decisions."
       - title: Software Solutions
         image: ../images/solutions/software-solutions.jpg
-        content: "Technology That Simplifies Business Complexity. We develop innovative software solutions designed to address business challenges, streamline processes, and enhance analytical and decision-making capabilities.
-        Coming Soon ..."
+        content: "Technology That Simplifies Business Complexity. We develop innovative software solutions designed to address business challenges, streamline processes, and enhance analytical and decision-making capabilities. Coming Soon ..."
   - _bookshop_name: "cta_mini"
     background_image: "/images/bg/home-3.jpg"
     preheading: "We provide a wide range of services"

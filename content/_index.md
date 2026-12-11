@@ -23,23 +23,24 @@ content_blocks:
       url: "/about"
   - _bookshop_name: "services"
     preheading: "Our Solutions"
-    heading: "We provide a wide range of solutions"
+    heading: "Solutions That Empower Better Business Decisions"
     sections:
       - title: Balanced Scorecard
         image: ../images/solutions/balanced-scorecard.jpeg
-        content: "Strategy + Alignment + Execution  Practical Strategy Development and Goal Setting - Communicating What Matters"
+        content: "Strategy. Alignment. Execution.  We help organisations translate their vision into actionable strategies, align business objectives, and establish measurable performance targets to drive effective execution and sustainable results."
       - title: Financial Modelling
         image: ../images/solutions/financial-modelling.jpeg
-        content: "We specialise in developing solution that include the best financial models that our clients need to navigate in the challenges economic environment"
+        content: "Building Financial Clarity and Confidence. We develop tailored financial models that help organisations assess investment opportunities, evaluate financial performance, forecast outcomes, and make sound financial decisions in an increasingly complex economic environment."
       - title: Risk Management
         image: ../images/solutions/risk-management.jpg
-        content: "Monte Carlo Simulation and other tools"
+        content: "Anticipate Risk. Evaluate Uncertainty. Make Informed Decisions. We provide advanced risk assessment, quantitative analysis, and simulation-based solutions to help organisations understand potential risks, evaluate possible outcomes, and make better-informed decisions."
       - title: Analytics for decision
         image: ../images/solutions/analytics-gemini.jpeg
-        content: "We use powerful statistical tools such as StatTools and XLStat to provide qualitative and quantitative analysis to our clients"
+        content: "Turning Data into Actionable Insights. We combine statistical analysis, business analytics, and AI-powered capabilities to transform complex data into meaningful insights that support smarter, evidence-based business decisions."
       - title: Software Solutions
         image: ../images/solutions/software-solutions.jpg
-        content: "Coming Soon..."
+        content: "Technology That Simplifies Business Complexity. We develop innovative software solutions designed to address business challenges, streamline processes, and enhance analytical and decision-making capabilities.
+        Coming Soon ..."
   - _bookshop_name: "cta_mini"
     background_image: "/images/bg/home-3.jpg"
     preheading: "We provide a wide range of services"

@@ -73,7 +73,10 @@ content_blocks:
 
           We develop innovative software solutions designed to address business
           challenges, streamline processes, and enhance analytical and
-          decision-making capabilities. Coming Soon ...
+          decision-making capabilities.
+
+
+          Coming Soon ...
   - _bookshop_name: cta_mini
     preheading: We provide a wide range of services
     heading: |-

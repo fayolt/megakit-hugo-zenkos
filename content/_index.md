@@ -61,10 +61,13 @@ content_blocks:
           risks, evaluate possible outcomes, and make better-informed decisions.
       - title: Analytics for decision
         image: ../images/solutions/analytics-gemini.jpeg
-        content: Turning Data into Actionable Insights. We combine statistical analysis,
-          business analytics, and AI-powered capabilities to transform complex
-          data into meaningful insights that support smarter, evidence-based
-          business decisions.
+        content: >-
+          **Turning Data into Actionable Insights**
+
+
+          We combine statistical analysis, business analytics, and AI-powered
+          capabilities to transform complex data into meaningful insights that
+          support smarter, evidence-based business decisions.
       - title: Software Solutions
         image: ../images/solutions/software-solutions.jpg
         content: >-
